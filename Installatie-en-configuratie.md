@@ -36,6 +36,3 @@
 
 ## Database-initialisatie
 Bij de eerste start maakt het programma automatisch de tabellen `objecten` en `medewerkers_bijstand` aan en normaliseert bestaande datumvelden.
-
-## PDF-handleiding genereren
-Volg de stappen in [`docs/handleiding.md`](../docs/handleiding.md) om een PDF-versie van de handleiding te maken met behulp van Pandoc.
